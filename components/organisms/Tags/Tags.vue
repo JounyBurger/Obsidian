@@ -3,7 +3,7 @@
     <breadcrumb
       :list="[
         { link: '/', label: 'Home' },
-        { link: '/posts', label: 'Posts' },
+        { link: '/posts', label: '記事一覧' },
         { link: null, label: $store.getters['tag/tag'].name }
       ]"
     />
@@ -114,6 +114,13 @@
               </nuxt-link>
             </div>
           </div>
+          <p class="py-2">
+            <n-link
+              to="/posts"
+              label="記事一覧に戻る"
+              class="text-blue hover:text-blue-darker no-underline hover:underline"
+            />
+          </p>
         </div>
         <div class="lg:w-1/3 p-4">
           <profile-card :author="$store.getters['author/author']" />
@@ -124,6 +131,7 @@
 </template>
 
 <script>
+import NLink from '~/components/atoms/links/NLink'
 import NTitle from '~/components/atoms/titles/NTitle'
 import NIcon from '~/components/atoms/NIcon'
 import Breadcrumb from '~/components/molecules/Breadcrumb'
@@ -133,6 +141,7 @@ import InformationBox from '~/components/molecules/Message/InformationBox'
 
 export default {
   components: {
+    NLink,
     NTitle,
     NIcon,
     Breadcrumb,
