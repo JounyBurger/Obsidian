@@ -1,6 +1,6 @@
 ![ブログ - スクショ](https://github.com/nakanakamu0828/myblog/blob/master/screenshot.png)
 
-# guide
+# ubigeo
 [![Netlify Status](https://api.netlify.com/api/v1/badges/cf529e87-8a15-41e2-ba14-55960a8d18cd/deploy-status)](https://app.netlify.com/sites/nakamublog/deploys)
 
 Nuxt.js + Contentful + TailwindCSSを利用した技術ブログです。
